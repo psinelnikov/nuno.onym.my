@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuno - Ashtanga Mysore Classes in Ericeira, Portugal</title>
+  <meta name="description" content="Personal Ashtanga Mysore classes in Ericeira, Portugal. Traditional yoga, individually guided for all levels. No experience needed." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fdf8f3',
+              100: '#f9ecd9',
+              200: '#f0d4a8',
+              300: '#e6b677',
+              400: '#db9847',
+              500: '#c97a2e',
+              600: '#a85f22',
+              700: '#874a1e',
+              800: '#6a3a1e',
+              900: '#52301c',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    [x-cloak] { display: none; }
+  </style>
+</head>
+<body class="font-sans bg-stone-50 text-stone-800 antialiased">
+
+  <!-- ======================== HEADER / NAV ======================== -->
+  <header class="sticky top-0 z-50 bg-stone-50/95 backdrop-blur border-b border-stone-200">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#home" class="flex items-center gap-2 text-xl font-bold tracking-tight text-brand-700">
+          <span class="inline-block h-8 w-8 rounded-full bg-brand-500"></span>
+          Nuno
+          <span class="hidden text-sm font-normal text-stone-500 sm:inline">Ashtanga Mysore · Ericeira</span>
+        </a>
+
+        <nav class="hidden items-center gap-8 text-sm font-medium text-stone-600 md:flex">
+          <a href="#about" class="hover:text-brand-600 transition-colors">About</a>
+          <a href="#practice" class="hover:text-brand-600 transition-colors">The Practice</a>
+          <a href="#schedule" class="hover:text-brand-600 transition-colors">Schedule</a>
+          <a href="#pricing" class="hover:text-brand-600 transition-colors">Pricing</a>
+          <a href="#faq" class="hover:text-brand-600 transition-colors">FAQ</a>
+          <a href="#contact" class="rounded-full bg-brand-500 px-5 py-2 text-white hover:bg-brand-600 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Mobile menu button -->
+        <button
+          type="button"
+          class="inline-flex items-center justify-center rounded-md p-2 text-stone-600 md:hidden"
+          onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"
+          aria-label="Toggle menu"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden border-t border-stone-200 md:hidden">
+      <nav class="flex flex-col gap-1 px-4 py-4 text-sm font-medium text-stone-600">
+        <a href="#about" class="rounded-lg px-3 py-2 hover:bg-stone-100" onclick="document.getElementById('mobile-menu').classList.add('hidden')">About</a>
+        <a href="#practice" class="rounded-lg px-3 py-2 hover:bg-stone-100" onclick="document.getElementById('mobile-menu').classList.add('hidden')">The Practice</a>
+        <a href="#schedule" class="rounded-lg px-3 py-2 hover:bg-stone-100" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Schedule</a>
+        <a href="#pricing" class="rounded-lg px-3 py-2 hover:bg-stone-100" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Pricing</a>
+        <a href="#faq" class="rounded-lg px-3 py-2 hover:bg-stone-100" onclick="document.getElementById('mobile-menu').classList.add('hidden')">FAQ</a>
+        <a href="#contact" class="rounded-lg bg-brand-500 px-3 py-2 text-white" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================== HERO ======================== -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-b from-brand-50 to-stone-50">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute -left-20 top-20 h-72 w-72 rounded-full bg-brand-400 blur-3xl"></div>
+      <div class="absolute right-0 bottom-0 h-96 w-96 rounded-full bg-brand-300 blur-3xl"></div>
+    </div>
+
+    <div class="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8 lg:py-32">
+      <div class="mx-auto max-w-3xl text-center">
+        <span class="inline-block rounded-full bg-brand-100 px-4 py-1.5 text-sm font-medium text-brand-700">
+          Ericeira, Portugal
+        </span>
+        <h1 class="mt-6 text-4xl font-extrabold tracking-tight text-stone-900 sm:text-5xl lg:text-6xl">
+          Ashtanga Mysore Classes
+          <span class="block text-brand-600">with Nuno</span>
+        </h1>
+        <p class="mt-6 text-lg text-stone-600 sm:text-xl">
+          A traditional yoga practice, individually guided for all levels. No experience needed.
+          You'll be taught step by step, at your own pace, in the heart of Ericeira.
+        </p>
+        <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a href="#contact" class="w-full rounded-full bg-brand-500 px-8 py-3.5 text-center font-semibold text-white shadow-lg shadow-brand-500/30 hover:bg-brand-600 transition-colors sm:w-auto">
+            Start Your Practice
+          </a>
+          <a href="#practice" class="w-full rounded-full border border-stone-300 bg-white px-8 py-3.5 text-center font-semibold text-stone-700 hover:bg-stone-100 transition-colors sm:w-auto">
+            Learn More
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== WHAT IS MYSORE STYLE ======================== -->
+  <section id="practice" class="bg-white py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+          What is Mysore Style?
+        </h2>
+        <p class="mt-4 text-lg text-stone-600">
+          Mysore style is a traditional yoga system from the south of India where breath and asanas
+          (postures) are linked in what is called the vinyasa system. Here, every movement has a
+          specific breath and counting.
+        </p>
+      </div>
+
+      <div class="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Feature 1 -->
+        <div class="rounded-2xl border border-stone-200 bg-stone-50 p-8 transition-shadow hover:shadow-lg">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-stone-900">Individual Guidance</h3>
+          <p class="mt-3 text-stone-600">
+            Every Mysore practice is taught on an individual basis. You'll receive one-on-one
+            attention from the teacher, tailored to your level and needs.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="rounded-2xl border border-stone-200 bg-stone-50 p-8 transition-shadow hover:shadow-lg">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-1.13a4 4 0 11-8 0 4 4 0 018 0zm6 0a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-stone-900">Group Energy</h3>
+          <p class="mt-3 text-stone-600">
+            While the practice is individual, you'll be supported by the group energy of other
+            students in the room and the guidance of the teacher.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="rounded-2xl border border-stone-200 bg-stone-50 p-8 transition-shadow hover:shadow-lg">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-stone-900">Vinyasa System</h3>
+          <p class="mt-3 text-stone-600">
+            Breath and movement are linked through a precise system of counting. This creates a
+            moving meditation that builds strength, flexibility, and focus.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="rounded-2xl border border-stone-200 bg-stone-50 p-8 transition-shadow hover:shadow-lg">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-stone-900">All Levels Welcome</h3>
+          <p class="mt-3 text-stone-600">
+            The practice is designed and adapted for all levels, all generations, people with
+            injuries, and is also suitable during pregnancy.
+          </p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="rounded-2xl border border-stone-200 bg-stone-50 p-8 transition-shadow hover:shadow-lg">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2-2z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-stone-900">No Experience Needed</h3>
+          <p class="mt-3 text-stone-600">
+            To start, you don't need any experience. You will learn the fundamental postures of the
+            Ashtanga sequence and the correct breathing technique, step by step.
+          </p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="rounded-2xl border border-stone-200 bg-stone-50 p-8 transition-shadow hover:shadow-lg">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-100 text-brand-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="mt-6 text-xl font-semibold text-stone-900">A Long-Term Journey</h3>
+          <p class="mt-3 text-stone-600">
+            Mysore practice is a journey, not a drop-in class. These classes are tailored for people
+            living in Ericeira for a long period (6+ months), allowing for real progression.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== WHAT TO EXPECT / COMMITMENT ======================== -->
+  <section class="bg-stone-100 py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+          What to Expect
+        </h2>
+        <p class="mt-4 text-lg text-stone-600">
+          This is a highly individual practice. Nuno will custom-tailor your practice to fit your
+          needs - understanding the commitment before you begin is essential.
+        </p>
+      </div>
+
+      <div class="mt-16 grid gap-6 lg:grid-cols-3">
+        <!-- Card 1 -->
+        <div class="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-stone-200">
+          <div class="p-8">
+            <span class="inline-block rounded-full bg-brand-100 px-3 py-1 text-xs font-semibold text-brand-700">Beginners</span>
+            <h3 class="mt-4 text-xl font-bold text-stone-900">Start From Zero</h3>
+            <p class="mt-3 text-stone-600">
+              You don't need any prior yoga experience. Nuno will guide you through the fundamental
+              postures and teach you the correct breathing technique from the very first session.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-stone-200">
+          <div class="p-8">
+            <span class="inline-block rounded-full bg-brand-100 px-3 py-1 text-xs font-semibold text-brand-700">Personalized</span>
+            <h3 class="mt-4 text-xl font-bold text-stone-900">Tailored to You</h3>
+            <p class="mt-3 text-stone-600">
+              Whether you have injuries, are pregnant, or are an experienced practitioner, the
+              practice is adapted to your body, your level, and your goals. Every student receives
+              individual attention within the group setting.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-stone-200">
+          <div class="p-8">
+            <span class="inline-block rounded-full bg-brand-100 px-3 py-1 text-xs font-semibold text-brand-700">Commitment</span>
+            <h3 class="mt-4 text-xl font-bold text-stone-900">A Regular Practice</h3>
+            <p class="mt-3 text-stone-600">
+              Mysore style requires consistency. Students are expected to practice regularly
+              (typically 4-6 days per week). This commitment is what allows the practice to take
+              root and transform your body and mind over time.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Commitment callout -->
+      <div class="mt-12 rounded-2xl bg-brand-600 px-8 py-10 text-center text-white sm:px-12">
+        <h3 class="text-2xl font-bold">Is Mysore Right for You?</h3>
+        <p class="mx-auto mt-4 max-w-2xl text-brand-50">
+          These classes are designed for people living in Ericeira for 6 months or more who are
+          ready to commit to a regular, transformative practice. If you're seeking a quick drop-in
+          class, this may not be the right fit, but if you're ready for a journey, you're in the
+          right place.
+        </p>
+        <a href="#contact" class="mt-8 inline-block rounded-full bg-white px-8 py-3 font-semibold text-brand-600 hover:bg-brand-50 transition-colors">
+          Talk to Nuno
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT NUNO ======================== -->
+  <section id="about" class="bg-white py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid items-center gap-12 lg:grid-cols-2">
+        <!-- Photo -->
+        <div class="relative">
+          <div class="aspect-square w-full max-w-md mx-auto overflow-hidden rounded-3xl bg-stone-100">
+            <img src="/public/nuno.jpeg" alt="Nuno performing yoga" class="h-full w-full object-cover" />
+          </div>
+          <div class="absolute -bottom-4 -right-4 rounded-2xl bg-brand-500 px-6 py-4 text-white shadow-lg">
+            <p class="text-sm font-medium">Ericeira</p>
+            <p class="text-xs text-brand-50">Portugal</p>
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <div>
+          <span class="inline-block rounded-full bg-brand-100 px-4 py-1.5 text-sm font-medium text-brand-700">
+            Your Teacher
+          </span>
+          <h2 class="mt-6 text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+            About Nuno
+          </h2>
+          <div class="mt-6 space-y-4 text-lg text-stone-600">
+            <p>
+              Nuno is a dedicated Ashtanga Yoga practitioner and teacher based in Ericeira, Portugal.
+              His journey with yoga began as a personal search for balance and well-being, and over
+              the years it has become a lifelong path of study and practice.
+            </p>
+            <p>
+              He teaches in the traditional Mysore style, honoring the method passed down through
+              generations in Mysore, South India. Nuno believes that yoga is for everyone,
+              regardless of age, fitness level, or experience, and is passionate about guiding
+              each student according to their individual needs.
+            </p>
+            <p>
+              His approach is patient, personal, and grounded. He meets each student where they are
+              and helps them build a sustainable practice that supports both body and mind.
+            </p>
+          </div>
+          <a href="#contact" class="mt-8 inline-block rounded-full border border-brand-300 px-6 py-3 font-semibold text-brand-600 hover:bg-brand-50 transition-colors">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== SCHEDULE ======================== -->
+  <section id="schedule" class="bg-stone-100 py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+          Class Schedule
+        </h2>
+        <p class="mt-4 text-lg text-stone-600">
+          Mysore classes run on weekday mornings. You can arrive anytime within the practice window -
+          your practice length depends on your level.
+        </p>
+      </div>
+
+      <div class="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+        <div class="rounded-xl bg-white p-6 text-center shadow-sm ring-1 ring-stone-200">
+          <p class="text-sm font-semibold uppercase tracking-wide text-brand-600">Monday</p>
+          <p class="mt-2 text-2xl font-bold text-stone-900">6:30-9:00</p>
+          <p class="mt-1 text-sm text-stone-500">Mysore practice</p>
+        </div>
+        <div class="rounded-xl bg-white p-6 text-center shadow-sm ring-1 ring-stone-200">
+          <p class="text-sm font-semibold uppercase tracking-wide text-brand-600">Tuesday</p>
+          <p class="mt-2 text-2xl font-bold text-stone-900">6:30-9:00</p>
+          <p class="mt-1 text-sm text-stone-500">Mysore practice</p>
+        </div>
+        <div class="rounded-xl bg-white p-6 text-center shadow-sm ring-1 ring-stone-200">
+          <p class="text-sm font-semibold uppercase tracking-wide text-brand-600">Wednesday</p>
+          <p class="mt-2 text-2xl font-bold text-stone-900">6:30-9:00</p>
+          <p class="mt-1 text-sm text-stone-500">Mysore practice</p>
+        </div>
+        <div class="rounded-xl bg-white p-6 text-center shadow-sm ring-1 ring-stone-200">
+          <p class="text-sm font-semibold uppercase tracking-wide text-brand-600">Thursday</p>
+          <p class="mt-2 text-2xl font-bold text-stone-900">6:30-9:00</p>
+          <p class="mt-1 text-sm text-stone-500">Mysore practice</p>
+        </div>
+        <div class="rounded-xl bg-white p-6 text-center shadow-sm ring-1 ring-stone-200">
+          <p class="text-sm font-semibold uppercase tracking-wide text-brand-600">Friday</p>
+          <p class="mt-2 text-2xl font-bold text-stone-900">6:30–9:00</p>
+          <p class="mt-1 text-sm text-stone-500">Mysore practice</p>
+        </div>
+      </div>
+
+      <div class="mt-8 grid gap-6 sm:grid-cols-2">
+        <div class="rounded-xl bg-brand-50 p-6 ring-1 ring-brand-200">
+          <div class="flex items-start gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 flex-shrink-0 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <div>
+              <h3 class="font-semibold text-stone-900">Open Practice Window</h3>
+              <p class="mt-1 text-sm text-stone-600">
+                Arrive anytime within the 3-hour window. A beginner's practice may take 30-45 minutes,
+                while an experienced practitioner may stay 90+ minutes. You'll be given your sequence
+                and practice at your own pace.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-xl bg-brand-50 p-6 ring-1 ring-brand-200">
+          <div class="flex items-start gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 flex-shrink-0 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <div>
+              <h3 class="font-semibold text-stone-900">Moon Days</h3>
+              <p class="mt-1 text-sm text-stone-600">
+                In the Ashtanga tradition, there is no practice on new and full moon days. Students
+                will be notified of moon day rest days each month.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PRICING ======================== -->
+  <section id="pricing" class="bg-white py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+          Pricing
+        </h2>
+        <p class="mt-4 text-lg text-stone-600">
+          Mysore is a commitment-based practice. Monthly enrollment includes unlimited access to
+          all weekday sessions.
+        </p>
+      </div>
+
+      <div class="mt-16 grid gap-8 lg:grid-cols-3">
+        <!-- Monthly Unlimited (featured) -->
+        <div class="relative rounded-2xl bg-brand-600 p-8 text-white shadow-xl lg:scale-105">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-white px-4 py-1 text-xs font-bold uppercase tracking-wide text-brand-600">
+            Recommended
+          </div>
+          <h3 class="text-xl font-bold">Monthly Unlimited</h3>
+          <p class="mt-2 text-sm text-brand-100">Best for committed students</p>
+          <p class="mt-6 text-4xl font-extrabold">€120<span class="text-lg font-normal text-brand-200">/month</span></p>
+          <ul class="mt-8 space-y-3 text-sm text-brand-50">
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Unlimited weekday Mysore sessions
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Individual guidance every session
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Personalized sequence development
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Suitable for all levels
+            </li>
+          </ul>
+          <a href="#contact" class="mt-8 block rounded-full bg-white py-3 text-center font-semibold text-brand-600 hover:bg-brand-50 transition-colors">
+            Get Started
+          </a>
+        </div>
+
+        <!-- Drop-in -->
+        <div class="rounded-2xl border border-stone-200 bg-stone-50 p-8">
+          <h3 class="text-xl font-bold text-stone-900">Single Class</h3>
+          <p class="mt-2 text-sm text-stone-500">Drop-in option</p>
+          <p class="mt-6 text-4xl font-extrabold text-stone-900">€20<span class="text-lg font-normal text-stone-400">/class</span></p>
+          <ul class="mt-8 space-y-3 text-sm text-stone-600">
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Single class drop-in
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Learn the fundamentals
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Individual assessment
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Try a class before committing
+            </li>
+          </ul>
+          <a href="#contact" class="mt-8 block rounded-full border border-stone-300 bg-white py-3 text-center font-semibold text-stone-700 hover:bg-stone-100 transition-colors">
+            Book a Class
+          </a>
+        </div>
+
+        <!-- Private -->
+        <div class="rounded-2xl border border-stone-200 bg-stone-50 p-8">
+          <h3 class="text-xl font-bold text-stone-900">Private Session</h3>
+          <p class="mt-2 text-sm text-stone-500">One-on-one instruction</p>
+          <p class="mt-6 text-4xl font-extrabold text-stone-900">€50<span class="text-lg font-normal text-stone-400">/session</span></p>
+          <ul class="mt-8 space-y-3 text-sm text-stone-600">
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              60–90 minutes
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Fully personalized practice
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              Ideal for injuries or specific needs
+            </li>
+            <li class="flex items-center gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              By appointment
+            </li>
+          </ul>
+          <a href="#contact" class="mt-8 block rounded-full border border-stone-300 bg-white py-3 text-center font-semibold text-stone-700 hover:bg-stone-100 transition-colors">
+            Book Private
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FAQ ======================== -->
+  <section id="faq" class="bg-stone-100 py-20 sm:py-28">
+    <div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+          Frequently Asked Questions
+        </h2>
+        <p class="mt-4 text-lg text-stone-600">
+          New to Mysore? Here are answers to common questions.
+        </p>
+      </div>
+
+      <div class="mt-12 space-y-4">
+        <!-- FAQ 1 -->
+        <details class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-stone-200" open>
+          <summary class="flex cursor-pointer items-center justify-between">
+            <h3 class="text-lg font-semibold text-stone-900">Do I need any yoga experience to start?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-stone-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <p class="mt-4 text-stone-600">
+            Not at all. To start with Ashtanga Mysore you don't need any experience. You will be
+            individually guided according to your own level. In the beginning, you'll learn the
+            fundamental postures of the sequence and the correct breathing technique, and your
+            practice will grow from there.
+          </p>
+        </details>
+
+        <!-- FAQ 2 -->
+        <details class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
+          <summary class="flex cursor-pointer items-center justify-between">
+            <h3 class="text-lg font-semibold text-stone-900">What if I have injuries or physical limitations?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-stone-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <p class="mt-4 text-stone-600">
+            The practice is designed and adapted for all levels and all generations, including
+            people with injuries. Nuno will assess your situation and modify postures as needed.
+            The individual nature of Mysore style makes it particularly well-suited for working
+            with injuries safely.
+          </p>
+        </details>
+
+        <!-- FAQ 3 -->
+        <details class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
+          <summary class="flex cursor-pointer items-center justify-between">
+            <h3 class="text-lg font-semibold text-stone-900">Is this practice suitable during pregnancy?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-stone-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <p class="mt-4 text-stone-600">
+            Yes, the practice is suitable during pregnancy. Nuno will adapt your sequence to
+            accommodate the changes in your body throughout your pregnancy. If you're pregnant,
+          please let Nuno know before your first session so the practice can be tailored
+            accordingly.
+          </p>
+        </details>
+
+        <!-- FAQ 4 -->
+        <details class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
+          <summary class="flex cursor-pointer items-center justify-between">
+            <h3 class="text-lg font-semibold text-stone-900">How often should I practice?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-stone-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <p class="mt-4 text-stone-600">
+            Traditionally, Ashtanga Mysore is practiced 6 days per week (Monday through Saturday),
+            with rest on moon days. However, for beginners, practicing 3–4 times per week is a
+            great start. As you build strength and familiarity with the sequence, you can increase
+            your frequency. Consistency is more important than frequency - a regular practice,
+            even if shorter, will yield the best results.
+          </p>
+        </details>
+
+        <!-- FAQ 5 -->
+        <details class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
+          <summary class="flex cursor-pointer items-center justify-between">
+            <h3 class="text-lg font-semibold text-stone-900">What should I bring to my first class?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-stone-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <p class="mt-4 text-stone-600">
+            Bring a yoga mat if you have one (one can be provided if needed), comfortable clothing
+            that allows movement, and a small towel. Avoid eating a heavy meal 2-3 hours before
+            practice. Come with an open mind, you'll be guided through everything else.
+          </p>
+        </details>
+
+        <!-- FAQ 6 -->
+        <details class="group rounded-xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
+          <summary class="flex cursor-pointer items-center justify-between">
+            <h3 class="text-lg font-semibold text-stone-900">Why is this for long-term residents only?</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0 text-stone-400 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </summary>
+          <p class="mt-4 text-stone-600">
+            Mysore style is a progressive practice - each session builds on the last. Nuno teaches
+            you postures one by one, and over time you memorize your sequence and develop a
+            self-directed practice. This requires a commitment of at least 6 months to truly
+            benefit. These classes are tailored for people living in Ericeira for a long period.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section id="contact" class="bg-white py-20 sm:py-28">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="overflow-hidden rounded-3xl bg-gradient-to-br from-brand-600 to-brand-800 px-8 py-16 text-center text-white sm:px-16">
+        <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">
+          Ready to Begin Your Practice?
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-lg text-brand-100">
+          Reach out to Nuno to schedule your first session or ask any questions. Whether you're
+          completely new to yoga or an experienced practitioner, you're welcome here.
+        </p>
+
+        <div class="mt-12 flex flex-col items-center justify-center gap-6 sm:flex-row">
+          <a href="mailto:nuno@example.com" class="flex items-center gap-3 rounded-full bg-white px-8 py-4 font-semibold text-brand-600 shadow-lg hover:bg-brand-50 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            nuno@example.com
+          </a>
+          <a href="https://wa.me/351900000000" target="_blank" rel="noopener" class="flex items-center gap-3 rounded-full border-2 border-white/30 px-8 py-4 font-semibold text-white hover:bg-white/10 transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            WhatsApp: +351 900 000 000
+          </a>
+        </div>
+
+        <p class="mt-8 text-sm text-brand-200">
+          Based in Ericeira, Portugal · Classes in person
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="bg-stone-900 text-stone-400">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <div>
+          <div class="flex items-center gap-2 text-lg font-bold text-white">
+            <span class="inline-block h-7 w-7 rounded-full bg-brand-500"></span>
+            Nuno
+          </div>
+          <p class="mt-4 text-sm">
+            Personal Ashtanga Mysore classes in Ericeira, Portugal. Traditional yoga, individually
+            guided for all levels.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-semibold uppercase tracking-wide text-white">Explore</h3>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-brand-400 transition-colors">About Nuno</a></li>
+            <li><a href="#practice" class="hover:text-brand-400 transition-colors">The Practice</a></li>
+            <li><a href="#schedule" class="hover:text-brand-400 transition-colors">Schedule</a></li>
+            <li><a href="#pricing" class="hover:text-brand-400 transition-colors">Pricing</a></li>
+            <li><a href="#faq" class="hover:text-brand-400 transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-semibold uppercase tracking-wide text-white">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>
+              <a href="mailto:nuno@example.com" class="hover:text-brand-400 transition-colors">nuno@example.com</a>
+            </li>
+            <li>
+              <a href="https://wa.me/351900000000" target="_blank" rel="noopener" class="hover:text-brand-400 transition-colors">WhatsApp: +351 900 000 000</a>
+            </li>
+            <li>Ericeira, Portugal</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 border-t border-stone-800 pt-8 text-center text-xs">
+        <p>&copy; <span id="year"></span> Nuno - Ashtanga Mysore Ericeira. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
